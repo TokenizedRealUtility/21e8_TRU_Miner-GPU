@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Your local TRU Core must already be running.
+# Replace the payout address below with YOUR TRU address.
+exec ./build/bin/21e8_TRU_Miner \
+  --node 127.0.0.1 \
+  --port 21832 \
+  --cookie "$HOME/.tru/rpc-cookie-21832" \
+  --mineraddr YOUR_TRU_PAYOUT_ADDRESS \
+  --devices all

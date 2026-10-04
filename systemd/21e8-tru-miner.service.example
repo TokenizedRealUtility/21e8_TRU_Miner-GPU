@@ -1,0 +1,15 @@
+[Unit]
+Description=21e8 TRU Standalone GPU Miner
+After=network-online.target
+
+[Service]
+Type=simple
+User=gw878
+WorkingDirectory=/home/gw878/21e8_TRU_Miner
+ExecStart=/home/gw878/21e8_TRU_Miner/build/bin/21e8_TRU_Miner --node 127.0.0.1 --port 21832 --cookie /home/gw878/.tru/rpc-cookie-21832 --mineraddr REPLACE_WITH_TRU_ADDRESS --devices all
+Restart=on-failure
+RestartSec=5
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

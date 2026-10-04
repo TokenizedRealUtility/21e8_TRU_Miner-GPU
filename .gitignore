@@ -1,0 +1,26 @@
+# Build output
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.so
+
+# Runtime / logs
+*.log
+*.pid
+
+# Secrets / local configuration
+.env
+*.cookie
+rpc-cookie*
+start_mining.sh
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*~
